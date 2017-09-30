@@ -8,28 +8,47 @@ So given a vector (0, -1) will point in the up direction, and a vector (0, 1) wi
 The X coordinates are the same as a normal coordinate system where (-1, 0) is left and (1, 0) is right.
 
 
-### Convex polygons
+### Convex polygons and coordinate order
 All polygons defined in this framework must be convex. For a polygon to be convex, all of its interior angles must be less than 180 degrees.
+
 
 Example of a Convex and Concave shape:
 
 ![ConvexConcave](https://user-images.githubusercontent.com/1080738/31048041-9bb37690-a615-11e7-9020-1b265dfe80f7.png)
 
 
+Polygons defined must have their coordinates defined in a counterclockwise order.
+Example of a triangle:
+      <PhysicsPolygon>
+          <points>
+              <!-- Point1: X:0, Y:20 -->
+              <Double fx:value="0.0" />
+              <Double fx:value="20.0" />
+
+              <!-- Point2: X:20, Y:20 -->
+              <Double fx:value="20.0" />
+              <Double fx:value="20.0" />
+
+              <!-- Point3: X:10, Y:0 -->
+              <Double fx:value="10.0" />
+              <Double fx:value="0.0" />
+          </points>
+      </PhysicsPolygon>
+
 ## Setting up a world
 
 In order to use the framework you need a root element of type PhysicsWorld which holds the Physics nodes.
 The PhysicsWorld has the following custom properties:
-* GravityX: The force of gravity on the X axis
-* GravityY: The force of gravity on the Y axis
-* PhysicsScale: This value determines how many pixels one meter is in the physics world
+* _GravityX_: The force of gravity on the X axis
+* _GravityY_: The force of gravity on the Y axis
+* _PhysicsScale_: This value determines how many pixels one meter is in the physics world
 
 
 The physics world also has events:
-* PhysicsStep: This event fires after every physics calculation. The framework runs at 60 steps per second, so this event will fire 60 times each second.
-* BeginCollision: This event will fire when two physics nodes collide, and contains which two physics nodes collided with each other
-* EndCollision: This event will fire when two physics nodes separates from a collision, and contains which two physics nodes which separated from each other. This method is useful when you want to transfer forces to the object that collided with, before doing custom logic.
+* _PhysicsStep_: This event fires after every physics calculation. The framework runs at 60 steps per second, so this event will fire 60 times each second.
+* _BeginCollision_: This event will fire when two physics nodes collide, and contains which two physics nodes collided with each other
+* _EndCollision_: This event will fire when two physics nodes separates from a collision, and contains which two physics nodes which separated from each other. This method is useful when you want to transfer forces to the object that collided with, before doing custom logic.
 
 
 The physics world also has a function to finish the game/level:
-* finishLevel(boolean completed, int endState) invoking this function will raise an event on the PhysicsGame class that can be handled. Depending on the completed state, PhysicsGame will either raise LevelComplete or LevelFailed.
+* _finishLevel(boolean completed, int endState)_ invoking this function will raise an event on the PhysicsGame class that can be handled. Depending on the completed state, PhysicsGame will either raise LevelComplete or LevelFailed.
