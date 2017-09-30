@@ -1,6 +1,3 @@
-# Documentation
-
-
 ## About the framework and environment
 
 
