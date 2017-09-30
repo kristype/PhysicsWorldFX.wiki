@@ -10,7 +10,8 @@ The X coordinates are the same as a normal coordinate system where (-1, 0) is le
 
 ### Convex polygons
 All polygons defined in this framework must be convex. For a polygon to be convex, all of its interior angles must be less than 180 degrees.
-
+Example of a Convex and Concave shape:
+![ConvexConcave](https://user-images.githubusercontent.com/1080738/31048041-9bb37690-a615-11e7-9020-1b265dfe80f7.png)
 
 ## Setting up a world
 In order to use the framework you need a root element of type PhysicsWorld which holds the Physics nodes.
