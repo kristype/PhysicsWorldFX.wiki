@@ -1,10 +1,16 @@
 # Documentation and examples
 
 ## About the framework and environment
+
+### Coordinate system
 The framework uses the JavaFX coordinate system, where point (0, 0) is top left in the coordinate system.
 This means that the Y coordinate is flipped when comparing it to normal coordinate systems. 
 So given a vector (0, -1) will point in the up direction, and a vector (0, 1) will point in the down direction.
 The X coordinates are the same as a normal coordinate system where (-1, 0) is left and (1, 0) is right.
+
+### Convex polygons
+All polygons defined in this framework must be convex. For a polygon to be convex, all of its interior angles must be less than 180 degrees.
+
 
 ## Setting up a world
 In order to use the framework you need a root element of type PhysicsWorld which holds the Physics nodes.
