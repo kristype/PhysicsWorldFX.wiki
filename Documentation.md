@@ -19,21 +19,22 @@ Example of a Convex and Concave shape:
 
 Polygons defined must have their coordinates defined in a counterclockwise order.
 Example of a triangle:
-      <PhysicsPolygon>
-          <points>
-              <!-- Point1: X:0, Y:20 -->
-              <Double fx:value="0.0" />
-              <Double fx:value="20.0" />
 
-              <!-- Point2: X:20, Y:20 -->
-              <Double fx:value="20.0" />
-              <Double fx:value="20.0" />
+    <PhysicsPolygon>
+        <points>
+            <!-- Point1: X:0, Y:20 -->
+            <Double fx:value="0.0" />
+            <Double fx:value="20.0" />
 
-              <!-- Point3: X:10, Y:0 -->
-              <Double fx:value="10.0" />
-              <Double fx:value="0.0" />
-          </points>
-      </PhysicsPolygon>
+            <!-- Point2: X:20, Y:20 -->
+            <Double fx:value="20.0" />
+            <Double fx:value="20.0" />
+
+            <!-- Point3: X:10, Y:0 -->
+            <Double fx:value="10.0" />
+            <Double fx:value="0.0" />
+        </points>
+    </PhysicsPolygon>
 
 ## Setting up a world
 
