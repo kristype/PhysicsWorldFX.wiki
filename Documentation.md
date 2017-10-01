@@ -53,3 +53,37 @@ The physics world also has events:
 
 The physics world also has a function to finish the game/level:
 * _finishLevel(boolean completed, int endState)_ invoking this function will raise an event on the PhysicsGame class that can be handled. Depending on the completed state, PhysicsGame will either raise LevelComplete or LevelFailed.
+
+## PhysicsNodes
+PhysicsCircle, this is a circle shape
+PhysicsRectangle, this is a rectangle shape
+PhysicsPolygon, this is a polygon shape that is set up with points
+PhysicsPolyline, this is a polyline shape that is set up with points
+GeometricComposition, this is a node that holds many shapes and combines them into one physical object. The geometric parameters set on this node overrides the geometric parameters set on the child nodes.
+
+### Geometric parameters
+All PhysicsNodes have geometric parameters, see documentation in the code for what each property does.
+
+Active
+Allow Sleep
+Angular Dampening
+Angular Velocity
+Awake
+Bullet
+Fixed Rotation
+Gravity scale
+Linear Dampening
+Linear Velocity X
+Linear Velocity Y
+Simulation Type
+
+### Physics parameters
+All PhysicsNodes except GeometricComposition have physics parameters, see documentation in the code for what each property does.
+
+Collision Filter Category
+Collision Filter Group
+Collision Filter Mask
+Density
+Friction
+Restitution
+Sensor
