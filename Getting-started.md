@@ -11,9 +11,10 @@ Import the root pom.xml file your Java IDE of choice (Eclipse eller IntelliJ) an
 
 ## SceneBuilder
 Download and install SceneBuilder for Java 8:
+
 http://gluonhq.com/products/scene-builder/#download
 
-In SceneBuilder import in the following order:
+In SceneBuilder import in the following order (Maven dependencies must have been resolved and the JavaFXGameAPI-framework must have been packaged):
 
     {UserFolder}/.m2/repository/org/jbox2d/jbox2d-library/2.2.1.1/jbox2d-library.2.2.1.1.jar
     {git clone directory}/JavaFXGameAPI/JavaFXGameAPI/target/JavaFXGameAPI-framework-1.0.0.jar
