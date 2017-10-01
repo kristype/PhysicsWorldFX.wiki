@@ -56,9 +56,13 @@ The physics world also has a function to finish the game/level:
 
 ## PhysicsNodes
 _PhysicsCircle_, this is a circle shape
+
 _PhysicsRectangle_, this is a rectangle shape
+
 _PhysicsPolygon_, this is a polygon shape that is set up with points
+
 _PhysicsPolyline_, this is a polyline shape that is set up with points
+
 _GeometricComposition_, this is a node that holds many shapes and combines them into one physical object. The geometric parameters set on this node overrides the geometric parameters set on the child nodes.
 
 
