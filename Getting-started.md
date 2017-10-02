@@ -1,9 +1,26 @@
 # Setting up development environment
 
-The framework requires JDK8
+The framework requires JDK8 and an IDE with Maven support
 
 ## IDE
-Clone the git project JavaFXGameAPI with the command:
+
+Download Eclipse installer:
+
+    https://wiki.eclipse.org/Eclipse_Installer
+
+
+Install Eclipse using the eclipse installer using the setup file:
+
+    https://drive.google.com/file/d/0B9DieWSDMTPaaENscEtrVG9jWWc/view?usp=sharing
+
+
+![eclipseinstaller1](https://user-images.githubusercontent.com/1080738/31090990-d6c4f7aa-a7a9-11e7-9969-045e9afb86f6.png)
+
+![eclipseinstaller2](https://user-images.githubusercontent.com/1080738/31090848-66c0af80-a7a9-11e7-81ed-f7b1a853d558.png)
+
+![eclipseinstaller3](https://user-images.githubusercontent.com/1080738/31090847-66a1b2c4-a7a9-11e7-8d95-eeda970e709e.png)
+
+Clone the git project JavaFXGameAPI to your workspace with the command (or using eclipse):
 
     git clone https://github.com/kristianw87/JavaFXGameAPI.git
 
