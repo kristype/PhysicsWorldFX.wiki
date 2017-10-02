@@ -13,12 +13,19 @@ Install Eclipse using the eclipse installer using the setup file:
 
     https://drive.google.com/file/d/0B9DieWSDMTPaaENscEtrVG9jWWc/view?usp=sharing
 
+Add user products:
 
 ![eclipseinstaller1](https://user-images.githubusercontent.com/1080738/31090990-d6c4f7aa-a7a9-11e7-9969-045e9afb86f6.png)
 
+Select the JavaFXGameAPI_eclipse.setup file:
+
 ![eclipseinstaller2](https://user-images.githubusercontent.com/1080738/31090848-66c0af80-a7a9-11e7-81ed-f7b1a853d558.png)
 
+Select the imported user product and press next:
+
 ![eclipseinstaller3](https://user-images.githubusercontent.com/1080738/31090847-66a1b2c4-a7a9-11e7-8d95-eeda970e709e.png)
+
+Follow the installation wizard to finish, no projects should be checked, and no changes should be made on the confirmation page.
 
 Clone the git project JavaFXGameAPI to your workspace with the command (or using eclipse):
 
