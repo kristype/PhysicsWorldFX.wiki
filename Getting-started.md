@@ -31,7 +31,7 @@ Clone the git project JavaFXGameAPI to your workspace with the command (or using
 
     git clone https://github.com/kristianw87/JavaFXGameAPI.git
 
-Import the root pom.xml file your Java IDE of choice (Eclipse eller IntelliJ) and run the maven build package. Jar file for the framework is then built into the target folder for JavaFxGameAPI.
+Import the root pom.xml file in your Java IDE of choice and run a maven build with the package goal. JAR file for the framework is then built into the target folder for JavaFxGameAPI.
 
 ## SceneBuilder
 Download and install SceneBuilder for Java 8:
