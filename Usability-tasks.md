@@ -6,7 +6,7 @@ Add a rectangle at the bottom that covers the width of the world and is 10px hig
 The rectangle should not be able to move.
 
 ## Create a falling triangle
-Add a triangle in the middle of the world and make it fall onto the non-movable square when the application starts. Use a gravity value of -1200.
+Add a triangle in the middle of the world and make it fall onto the non-movable square when the application starts. Use a gravity value of 1200.
 
 ## Make a geometrical composition
 Add a geometrical composition in the middle of the world and use the triangle and a new rectangle as the geometrical composition children. 
