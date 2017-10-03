@@ -19,6 +19,8 @@ Example of a Convex and Concave shape:
 
 Polygons defined must have their coordinates defined in a counterclockwise order.
 Example of a triangle:
+
+
     <?import java.lang.Double?>
 
     <PhysicsPolygon>
