@@ -15,8 +15,8 @@ Add a geometrical composition in the middle of the world and use the triangle an
 When space is pressed, apply a force in the v=(0, -1) direction with a force of 1500.
 Use the physics step eventhandler and check if space is pressed, then apply the force.
 
-When left is pressed, apply a force in the v=(1, 0) direction with a force of 500.
-When right is pressed, apply a force in the v=(-1, 0) direction with a force of 500.
+When left is pressed, apply a force in the v=(-1, 0) direction with a force of 500.
+When right is pressed, apply a force in the v=(1, 0) direction with a force of 500.
 
 ## Add a rectangle with a style class
 Add a rectangle at the bottom right corner of the world. Add a style class to the rectangle named “endblock”. The square should should not be able to move.
